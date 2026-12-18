@@ -38,7 +38,6 @@ A ready-built copy of the site is in `public/` (run `npx serve public` to view i
 
 ## Deploy to GitHub Pages
 
-0. Move `deploy.yml` to `.github/workflows/deploy.yml` (`mkdir -p .github/workflows && mv deploy.yml .github/workflows/`).
 1. Create a public repo named `dvose.github.io` and push this folder to its `main` branch.
 2. In the repo, go to **Settings → Pages** and set **Source** to **GitHub Actions**.
 3. Every push to `main` runs `.github/workflows/deploy.yml`, which builds the site and publishes it at https://dvose.github.io.
